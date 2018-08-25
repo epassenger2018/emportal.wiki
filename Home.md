@@ -14,3 +14,9 @@ and it gets processed from js
 which is located inside assets
 
 there are two seperate assets, one for the front-end, one for admin / vendor panel
+
+## Dev server
+Host: 142.93.246.167
+dev user: emportal
+password: Browser00!
+
