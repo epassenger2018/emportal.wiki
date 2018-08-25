@@ -17,6 +17,8 @@ there are two seperate assets, one for the front-end, one for admin / vendor pan
 
 ## Dev server
 Host: 142.93.246.167
+
 dev user: emportal
+
 password: Browser00!
 
